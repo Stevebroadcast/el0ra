@@ -4,11 +4,10 @@
   "version": "1.0.0",
   "type": "module",
   "description": "ÉLORA — a fictional luxury jewelry e-commerce concept (portfolio project).",
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
-  },
+"scripts": {
+  "dev": "vite",
+  "build": "node node_modules/vite/bin/vite.js build"
+},
   "dependencies": {
     "framer-motion": "^11.11.17",
     "lucide-react": "^0.460.0",
@@ -20,6 +19,6 @@
     "@tailwindcss/vite": "^4.0.0",
     "@vitejs/plugin-react": "^4.3.4",
     "tailwindcss": "^4.0.0",
-    "vite": "^5.4.11"
+    "vite": "^5.4.21"
   }
 }
