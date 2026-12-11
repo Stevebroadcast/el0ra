@@ -9,7 +9,7 @@ import { PageTransition } from '../components/Motion';
 import { usePageMeta } from '../hooks/usePageMeta';
 
 export default function Home() {
-  usePageMeta(null, 'ÉLORA, a fictional fine jewelry house: timeless gold necklaces, earrings, rings and bracelets designed to celebrate every moment.');
+  usePageMeta(null, 'ORIELLE, a fictional fine jewelry house: timeless gold necklaces, earrings, rings and bracelets designed to celebrate every moment.');
   return (
     <PageTransition>
       <Hero />

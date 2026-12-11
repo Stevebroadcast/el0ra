@@ -5,7 +5,7 @@ import { getProduct } from '../data/products';
 const WishlistContext = createContext(null);
 
 export function WishlistProvider({ children }) {
-  const [ids, setIds] = useLocalStorage('elora:wishlist', []);
+  const [ids, setIds] = useLocalStorage('orielle:wishlist', []);
 
   const items = useMemo(() => ids.map(getProduct).filter(Boolean), [ids]);
   const has = useCallback((id) => ids.includes(id), [ids]);

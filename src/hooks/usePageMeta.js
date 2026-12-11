@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-const SUFFIX = 'ÉLORA Fine Jewelry';
+const SUFFIX = 'ORIELLE Fine Jewelry';
 
 /** Sets document title and meta description for SEO-friendly pages. */
 export function usePageMeta(title, description) {

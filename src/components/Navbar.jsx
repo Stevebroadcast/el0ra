@@ -18,8 +18,8 @@ export const NAV_LINKS = [
 
 export function Logo({ className = '' }) {
   return (
-    <Link to="/" className={`font-display text-2xl tracking-[0.28em] md:text-[1.7rem] ${className}`} aria-label="ÉLORA home">
-      ÉLORA
+    <Link to="/" className={`font-display text-2xl tracking-[0.28em] md:text-[1.7rem] ${className}`} aria-label="ORIELLE home">
+      ORIELLE
     </Link>
   );
 }
@@ -150,7 +150,7 @@ function MobileMenu({ open, onClose, wishCount }) {
             transition={{ duration: 0.55, ease: EASE }}
           >
             <div className="flex items-center justify-between">
-              <span className="font-display text-xl tracking-[0.28em]">ÉLORA</span>
+              <span className="font-display text-xl tracking-[0.28em]">ORIELLE</span>
               <button
                 type="button"
                 onClick={onClose}

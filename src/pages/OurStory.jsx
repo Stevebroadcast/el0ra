@@ -5,14 +5,14 @@ import { editorial } from '../data/images';
 import { usePageMeta } from '../hooks/usePageMeta';
 
 const steps = [
-  { title: 'Sketch', text: 'Every ÉLORA piece starts as a pencil drawing, refined until the line feels inevitable.' },
+  { title: 'Sketch', text: 'Every ORIELLE piece starts as a pencil drawing, refined until the line feels inevitable.' },
   { title: 'Model', text: 'Designs are carved in wax and tested on the body, so proportions feel right in real life.' },
   { title: 'Cast & finish', text: 'Each casting is filed, polished and checked by hand before it is approved.' },
   { title: 'Wrap', text: 'Pieces leave the studio in a recycled linen box, ready to be given or kept.' },
 ];
 
 export default function OurStory() {
-  usePageMeta('Our Story', 'The fictional story behind ÉLORA: timeless jewelry designed to celebrate meaningful moments.');
+  usePageMeta('Our Story', 'The fictional story behind ORIELLE: timeless jewelry designed to celebrate meaningful moments.');
   return (
     <PageTransition>
       <section className="container-luxe pb-20 pt-14 md:pt-20">
@@ -21,7 +21,7 @@ export default function OurStory() {
           A little brilliance. <em className="italic text-gold-deep">A lasting impression.</em>
         </h1>
         <p className="mt-8 max-w-xl text-xs italic text-taupe">
-          ÉLORA is a fictional jewelry house created for a design and frontend portfolio. The story, studio and process below are
+          ORIELLE is a fictional jewelry house created for a design and frontend portfolio. The story, studio and process below are
           concept writing, not claims about a real company.
         </p>
       </section>
@@ -37,7 +37,7 @@ export default function OurStory() {
         </Reveal>
         <Reveal delay={0.1} className="space-y-6 text-[1.0625rem] leading-relaxed text-cocoa lg:col-span-6 lg:col-start-7">
           <p>
-            We imagined ÉLORA as a small studio with a single conviction: that the pieces we treasure most are the ones tied to a
+            We imagined ORIELLE as a small studio with a single conviction: that the pieces we treasure most are the ones tied to a
             moment. A graduation, a new city, a promise made quietly. Jewelry should be calm enough to wear every day, and good
             enough to outlive the day it was bought.
           </p>

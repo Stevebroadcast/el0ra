@@ -8,7 +8,7 @@ import { usePageMeta } from '../hooks/usePageMeta';
 const TOPICS = ['A question about a piece', 'Sizing help', 'An existing order', 'Press & collaborations', 'Something else'];
 
 export default function Contact() {
-  usePageMeta('Contact', 'Contact the ÉLORA client care team (concept project).');
+  usePageMeta('Contact', 'Contact the ORIELLE client care team (concept project).');
   const [form, setForm] = useState({ name: '', email: '', topic: TOPICS[0], message: '' });
   const [errors, setErrors] = useState({});
   const [sent, setSent] = useState(false);
@@ -62,7 +62,7 @@ export default function Contact() {
               <Mail size={18} strokeWidth={1.25} className="mt-1 text-gold-deep" />
               <div>
                 <p className="eyebrow text-[0.625rem] text-taupe">Email</p>
-                <p className="mt-1 select-all">care@elora.example</p>
+                <p className="mt-1 select-all">care@orielle.example</p>
               </div>
             </li>
             <li className="flex gap-4">

@@ -10,7 +10,7 @@ export default function Loader() {
       exit={{ opacity: 0 }}
       transition={{ duration: 0.8, ease: EASE }}
       role="status"
-      aria-label="Loading ÉLORA"
+      aria-label="Loading ORIELLE"
     >
       <div className="flex flex-col items-center gap-5">
         <motion.span
@@ -19,7 +19,7 @@ export default function Loader() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: EASE }}
         >
-          ÉLORA
+          ORIELLE
         </motion.span>
         <motion.span
           className="block h-px w-24 origin-left bg-gold"

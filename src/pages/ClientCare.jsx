@@ -32,7 +32,7 @@ function Block({ id, title, children }) {
 }
 
 export default function ClientCare() {
-  usePageMeta('Client Care', 'Shipping, returns, ring sizing and jewelry care for ÉLORA (illustrative policies).');
+  usePageMeta('Client Care', 'Shipping, returns, ring sizing and jewelry care for ORIELLE (illustrative policies).');
   return (
     <PageTransition>
       <section className="container-luxe pb-24 pt-14 md:pb-32 md:pt-20">

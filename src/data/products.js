@@ -140,7 +140,7 @@ export const products = [
     short: 'A four-claw solitaire on a slender band.',
     description:
       'Clean lines, a raised four-claw setting and a fine knife-edge band. Solenne lets a single stone do all the talking.',
-    details: ['Solid 14k yellow gold', 'Lab-grown diamond, 0.5 ct round brilliant', 'Band width 1.8 mm', 'Presented in an ÉLORA linen box'],
+    details: ['Solid 14k yellow gold', 'Lab-grown diamond, 0.5 ct round brilliant', 'Band width 1.8 mm', 'Presented in an ORIELLE linen box'],
     options: [RING_SIZE],
   },
   {

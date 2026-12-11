@@ -1,8 +1,8 @@
-# ÉLORA — Luxury Jewelry E-commerce Concept
+# ORIELLE — Luxury Jewelry E-commerce Concept
 
 > *A little brilliance. A lasting impression.*
 
-ÉLORA is a **fictional** fine-jewelry house, designed and built as a frontend portfolio project. No real products are sold, no payments are taken, and all brand history, testimonials and policies are clearly labelled concept writing.
+ORIELLE is a **fictional** fine-jewelry house, designed and built as a frontend portfolio project. No real products are sold, no payments are taken, and all brand history, testimonials and policies are clearly labelled concept writing.
 
 ## Stack
 
@@ -69,4 +69,4 @@ All photography is from [Pexels](https://www.pexels.com) and used under the [Pex
 
 ## Disclaimer
 
-ÉLORA is not a real company. Testimonials are labelled samples, the checkout never collects payment details or creates orders, and the newsletter/contact forms do not send or store data.
+ORIELLE is not a real company. Testimonials are labelled samples, the checkout never collects payment details or creates orders, and the newsletter/contact forms do not send or store data.
