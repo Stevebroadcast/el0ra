@@ -5,7 +5,7 @@ import { usePageMeta } from '../hooks/usePageMeta';
 
 export default function WishlistPage() {
   const { count } = useWishlist();
-  usePageMeta('Wishlist', 'Your saved ÉLORA pieces.');
+  usePageMeta('Wishlist', 'Your saved ORIELLE pieces.');
   return (
     <PageTransition>
       <section className="container-luxe pb-24 pt-14 md:pb-32 md:pt-20">

@@ -29,7 +29,7 @@ export default function Newsletter() {
     <section id="newsletter" className="container-luxe scroll-mt-28 py-24 md:py-32" aria-labelledby="newsletter-title">
       <div className="grid gap-12 border-y border-line py-16 md:py-20 lg:grid-cols-2 lg:gap-20">
         <Reveal>
-          <p className="eyebrow text-taupe">The ÉLORA letter</p>
+          <p className="eyebrow text-taupe">The ORIELLE letter</p>
           <h2 id="newsletter-title" className="mt-6 text-headline">
             A little elegance <em className="italic text-gold-deep">in your inbox.</em>
           </h2>

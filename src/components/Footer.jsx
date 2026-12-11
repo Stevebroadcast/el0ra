@@ -83,7 +83,7 @@ export default function Footer() {
                 </li>
               ))}
               <li className="pt-1 text-xs leading-relaxed text-ivory/45">
-                Links open each platform's home page. ÉLORA has no real social accounts.
+                Links open each platform's home page. ORIELLE has no real social accounts.
               </li>
             </Column>
           </div>
@@ -93,11 +93,11 @@ export default function Footer() {
           aria-hidden="true"
           className="mt-20 select-none font-display text-[clamp(4.5rem,19vw,17rem)] leading-[0.8] tracking-[0.06em] text-ivory/[0.07]"
         >
-          ÉLORA
+          ORIELLE
         </p>
 
         <div className="mt-8 flex flex-col gap-4 border-t border-ivory/15 pt-8 text-xs text-ivory/55 md:flex-row md:items-center md:justify-between">
-          <p>© {new Date().getFullYear()} ÉLORA. A fictional brand created as a design and frontend portfolio concept.</p>
+          <p>© {new Date().getFullYear()} ORIELLE. A fictional brand created as a design and frontend portfolio concept.</p>
           <p>
             Photography via{' '}
             <a href="https://www.pexels.com" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-ivory">

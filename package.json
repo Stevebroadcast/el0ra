@@ -1,9 +1,9 @@
 {
-  "name": "elora-jewelry",
+  "name": "orielle-jewelry",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "ÉLORA — a fictional luxury jewelry e-commerce concept (portfolio project).",
+  "description": "ORIELLE — a fictional luxury jewelry e-commerce concept (portfolio project).",
 "scripts": {
   "dev": "vite",
   "build": "node node_modules/vite/bin/vite.js build"

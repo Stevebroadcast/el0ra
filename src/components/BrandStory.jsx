@@ -35,7 +35,7 @@ export default function BrandStory() {
           </Reveal>
           <Reveal delay={0.1}>
             <p className="mt-8 text-[1.0625rem] leading-relaxed text-cocoa">
-              ÉLORA was imagined around a simple idea: the jewelry we keep longest is the jewelry that marks a moment. A
+              ORIELLE was imagined around a simple idea: the jewelry we keep longest is the jewelry that marks a moment. A
               first job, a promise, a quiet Sunday. We design pieces that are calm enough to wear every day and meaningful
               enough to pass on.
             </p>
@@ -53,7 +53,7 @@ export default function BrandStory() {
               ))}
             </dl>
             <p className="mt-8 text-xs italic text-taupe/80">
-              ÉLORA is a fictional brand. Its story and craftsmanship details are concept writing, not verified claims.
+              ORIELLE is a fictional brand. Its story and craftsmanship details are concept writing, not verified claims.
             </p>
             <Button to="/our-story" variant="outline" className="mt-8">
               Read our story

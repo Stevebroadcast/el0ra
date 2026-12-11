@@ -7,7 +7,7 @@ const CartContext = createContext(null);
 const MAX_QTY = 10;
 
 export function CartProvider({ children }) {
-  const [lines, setLines] = useLocalStorage('elora:cart', []);
+  const [lines, setLines] = useLocalStorage('orielle:cart', []);
   const [isOpen, setIsOpen] = useState(false);
 
   // Drop lines for products that no longer exist in the catalogue.

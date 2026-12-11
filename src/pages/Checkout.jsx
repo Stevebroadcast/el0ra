@@ -108,7 +108,7 @@ function Summary({ items, subtotal, shippingCost, total }) {
 }
 
 export default function Checkout() {
-  usePageMeta('Checkout (demo)', 'Demo checkout for the ÉLORA concept store. No payment is taken.');
+  usePageMeta('Checkout (demo)', 'Demo checkout for the ORIELLE concept store. No payment is taken.');
   const { items, subtotal, clearCart } = useCart();
   const [values, setValues] = useState(initialValues);
   const [errors, setErrors] = useState({});
@@ -213,7 +213,7 @@ export default function Checkout() {
         </div>
         <div className="mt-6 flex gap-3 bg-cream/70 p-4 text-sm text-cocoa">
           <Info size={16} strokeWidth={1.25} className="mt-0.5 shrink-0 text-gold-deep" />
-          <p>ÉLORA is a fictional concept store. This checkout validates your entries but never takes payment, creates an order or stores your details.</p>
+          <p>ORIELLE is a fictional concept store. This checkout validates your entries but never takes payment, creates an order or stores your details.</p>
         </div>
 
         <div className="mt-12 grid gap-14 lg:grid-cols-12">

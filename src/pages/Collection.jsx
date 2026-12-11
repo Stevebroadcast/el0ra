@@ -49,7 +49,7 @@ export default function Collection({ mode }) {
   const intro = collection
     ? collection.description
     : mode === 'new'
-      ? 'The latest designs from the ÉLORA studio, newly arrived for the season.'
+      ? 'The latest designs from the ORIELLE studio, newly arrived for the season.'
       : 'Necklaces, earrings, rings and bracelets. Every piece designed to be worn for years, not seasons.';
 
   usePageMeta(title, `${title}: ${intro}`);
