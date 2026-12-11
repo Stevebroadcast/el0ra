@@ -27,7 +27,7 @@ export default function SmartImage({
           aria-label={alt}
           className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-cream to-sand text-gold-deep"
         >
-          <span className="font-display text-5xl italic leading-none opacity-70">É</span>
+          <span className="font-display text-5xl italic leading-none opacity-70">O</span>
           {label && <span className="eyebrow text-taupe">{label}</span>}
         </div>
       ) : (
